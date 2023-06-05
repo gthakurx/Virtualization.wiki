@@ -39,6 +39,8 @@ System memory management unit
 
 These aspects of virtualized environments in the ARMv8 systems are handled by two units: the generic interrupt controller (GIC) and the system memory management unit (SMMU) (Figure 3). SMMUs perform translation of I/O addresses in the same way as it is done for CPU-initiated memory accesses. The unit supports the one- and two-stage translation of I/O addresses. Due to this, the benefits of translation and protection of memory areas can be used in VMs as well as in the hypervisor. Hence, devices are allowed to read/write only to/from specific memory address ranges.
 
+![image](https://github.com/gthakurx/Virtualization/assets/6688364/6d376941-b465-45a9-9cef-cdd60b9e781e)
+
 
 Fig 3. The system memory management unit (SMMU) (Source: Auriga)
 
